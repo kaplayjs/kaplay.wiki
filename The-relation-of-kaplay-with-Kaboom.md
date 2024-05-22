@@ -3,3 +3,7 @@ On 21 May 2024 we took the decision to create this spiritual successor of kaboom
 This was due to layoffs at replit (creators of Kaboom), and among those affected was the original creator of Kaboom. Prior to this the project was pretty much abandoned with no major releases for more than a year.
 
 The idea is to expand what kaboom was under a new identity, kaplay itself is fully compatible with Kaboom.
+
+## FAQ
+- **Q:** Will `addKaboom()` or `kaboom()` be removed? My game will be broken?
+- **A:** No, but in the future, `kaboom()` will become an alias. `addKaboom` won't be removed
