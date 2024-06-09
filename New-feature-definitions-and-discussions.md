@@ -3,4 +3,5 @@
 * Camera
 * [Layers](Layers)
 * Name
+* Parent
 * Viewport
