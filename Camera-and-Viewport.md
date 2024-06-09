@@ -29,3 +29,5 @@ When null is assigned as camera (the default), The default camera is used.
 When a mask is active, the viewport's framebuffer will be drawn masked.
 
 The viewport does not use the active post effect since it is attached to a node, not global. To achieve a post effect on the viewport only, use a shader component on the viewport node.
+
+A custom viewport's contents is not rendered when rendering the tree, it's rendering is deferred. First all the custom viewports' contents is rendered in framebuffers, then those framebuffers are rendered in the main viewport. So you can't recurse. When rendering a viewport different from the main viewport, all viewports are seen as not visible.
