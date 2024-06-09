@@ -1,7 +1,7 @@
 # New components
 
-* [Camera and Viewport](Camera)
+* [Camera](Camera-and-Viewport)
 * [Layers](Layers)
 * [Name](Name)
 * [Parent](Parent)
-* [Camera and Viewport](Viewport)
+* [Viewport](Camera-and-Viewport)
