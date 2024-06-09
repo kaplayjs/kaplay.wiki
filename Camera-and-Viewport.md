@@ -27,3 +27,5 @@ When no viewport is defined,the viewport defaults to the kaplay screen. When a v
 When null is assigned as camera (the default), The default camera is used.
 
 When a mask is active, the viewport's framebuffer will be drawn masked.
+
+The viewport does not use the active post effect since it is attached to a node, not global. To achieve a post effect on the viewport only, use a shader component on the viewport node.
