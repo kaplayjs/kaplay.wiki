@@ -25,3 +25,5 @@ vp.camera = "second camera"
 
 When no viewport is defined,the viewport defaults to the kaplay screen. When a viewport is defined, no default viewport is rendered.
 When null is assigned as camera (the default), The default camera is used.
+
+When a mask is active, the viewport's framebuffer will be drawn masked.
