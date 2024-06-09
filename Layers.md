@@ -2,11 +2,13 @@ Layers are coming back soon in Kaplay. Though there are a few things which need 
 Layers works as follows:
 
 ```ts
+// Define the layers as well as the default layer
 layers(["bg", "game", "ui"], "game");
 
 // bg layer
 add([
     rect(width(), height()),
+    // Draw this object in the bg layer
     layer("bg"),
     color(rgb(64, 128, 255))
 ])
