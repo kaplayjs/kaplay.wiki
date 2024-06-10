@@ -20,10 +20,12 @@ There are a few known caveats:
 * The mask component works on the children of the node it is attached to. With local sorting there is no problem. With global sorting, the children may be in another layer and not drawn right after the mask is set. So the children need to know that they need to set the mask first, before drawing. This adds quite some complexity. Unity has mask as a component, but on the object which is masked.
 * The drawon component is similar. It switches the current framebuffer for its owner and children.
 
-  Root
-   | Mask
-      | First masked node
-      | Second masked node
+```
+Root
+ | Mask
+    | First masked node
+    | Second masked node
+```
 
 Right now Mask is drawn, then First, and finally Second.
 If we would sort all three nodes first, and the layer and/or z would place First and Second before Mask, we need to know that we need to make the mask active for First and Second. Also, if First and Second are still bunched together, we would want to make the mask active only once to draw both.
