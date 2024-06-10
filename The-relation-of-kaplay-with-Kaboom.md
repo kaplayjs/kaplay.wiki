@@ -6,4 +6,7 @@ The idea is to expand what kaboom was under a new identity, kaplay itself is ful
 
 ## FAQ
 - **Q:** Will `addKaboom()` or `kaboom()` be removed? My game will be broken?
-- **A:** No, but in the future, `kaboom()` will become an alias. `addKaboom` won't be removed
+- **A:** No, `kaboom()` is an alias for `kaplay()`, and works equal. `addKaboom` won't be removed
+
+- **Q:** Will be there breaking changes? 
+- **A:** Nop, the target of 3001 is no breaking changes, only features
