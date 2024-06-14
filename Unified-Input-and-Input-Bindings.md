@@ -23,7 +23,7 @@ setButton("up", {
     controller: ["dpad-up"],
 });
 
-getButton("")
+getButton("up") // get the up bindings 
 ```
 
 **Using input bindings**
