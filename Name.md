@@ -1,10 +1,10 @@
-The name component assigns a name to an object which can be used to search on, or to assign animations to.
+The named component assigns a name to an object which can be used to search on, or to assign animations to.
 
 ```ts
 leftLeg.add([
   sprite(),
-  name("left-foot")
+  named("left-foot")
 ])
 
-character.get({name: "left-foot"})
+character.query({name: "left-foot"})
 ```
