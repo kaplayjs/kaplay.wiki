@@ -22,3 +22,5 @@ export interface ParticlesComp extends Comp {
 
 export function particles(opt: ParticlesOpt): ParticlesComp
 ```
+
+If needed a separate emitter component can be made to emit particles as objects. However this will have worse performance and as such should not be encouraged.
