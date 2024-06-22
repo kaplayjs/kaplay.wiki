@@ -20,5 +20,5 @@ export interface ParticlesComp extends Comp {
     onEnd(cb: () => void): void;
 }
 
-export function particles(opt: ParticlesOpt): ParticlesComp {
+export function particles(opt: ParticlesOpt): ParticlesComp
 ```
