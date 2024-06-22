@@ -1,3 +1,5 @@
+The following are a bunch of behavior components which can be used to build "intelligent" enemies or NPCs.
+
 # Sentry
 
 Sentry is a component which looks out for certain objects. These objects need to satisfy a number of requirements to be spotted such as tags, name, distance etc given by a QueryOpt. A custom predicate callback can be given as well.
