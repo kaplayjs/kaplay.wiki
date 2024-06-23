@@ -1,5 +1,9 @@
 Particles is a component so that transformation can be optimized and all particles can be drawn at once.
 
+Particles has options for the emitter and the particles. The emitter decides where, how and when particles are emitted.
+An emitter can emit particles periodically or instantly using the emit command.
+Once emitted, the particle options will decide how the particle looks, moves and how long it lives.
+
 ```ts
 export type ParticlesOpt = {
     maxParticles: number;
