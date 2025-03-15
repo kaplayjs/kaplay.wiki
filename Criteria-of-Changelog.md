@@ -1,11 +1,11 @@
 # Criteria of changelog
 
-There's two files for changelogs
+There's two files for changelogs:
 
-- `CHANGELOG.md`: Reflects changes in semantic versions (the form `0.0.0`)
-- `ALPHA_CHANGELOG.md`: Reflect changes in alpha/beta versions (the form `0.0.0-(beta|alpha)`)
+- `CHANGELOG.md`: Reflects changes in semantic versions (format `0.0.0`)
+- `ALPHA_CHANGELOG.md`: Reflect changes in alpha/beta versions (format `0.0.0-(beta|alpha)`)
 
-As described in the top of every file, we base our format in the specification [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+As described at the top of every file, we based our format in the specification [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Criteria of changelog entries
 
