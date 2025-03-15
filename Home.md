@@ -1,4 +1,3 @@
-Welcome to the KAPLAY guide, here we create some guides, we specify the design of KAPLAY and new features
+# KAPLAY.js
 
-* [Performance guide](performance-guide)
-* [New feature prototyping](new-feature-prototyping)
+Welcome to the KAPLAY.js Wiki, here we may draft some features and document the process of development. Very interesting if you are or want to become a contributor!
