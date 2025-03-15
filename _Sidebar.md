@@ -1,4 +1,5 @@
-![](https://github.com/kaplayjs/kaplay/raw/master/kaplay.webp)
+![image](https://github.com/user-attachments/assets/0d37f08f-a695-4eee-bc67-5da724c11985)
+
 
 ## KAPLAY Development
 
