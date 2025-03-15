@@ -1,12 +1,14 @@
-On 21 May 2024 we took the decision to create this spiritual successor of kaboom, being also a fork of it.
+# KAPLAY relationship with Kaboom.js
 
-This was due to layoffs at replit (creators of Kaboom). Prior to this the project was pretty much abandoned with no major releases for more than a year.
+On May 21, 2024, we decided to create this spiritual successor to Kaboom.js, which is also a fork.
 
-The idea is to expand what kaboom was under a new identity, kaplay itself is fully compatible with Kaboom.
+Before this success, Kaboom.js was practically abandoned, with no major releases for over a year.
+
+The idea is to expand what was Kaboom.js under a new identity; KAPLAY is fully compatible with Kaboom.js.
 
 ## FAQ
-- **Q:** Will `addKaboom()` or `kaboom()` be removed? My game will be broken?
-- **A:** No, `kaboom()` is an alias for `kaplay()`, and works equal. `addKaboom` won't be removed
+- **Q:** Will `addKaboom()` or `kaboom()` be removed? Will my game stop working?
+- **A:** No, `kaboom()` is an alias for `kaplay()` and works the same. `addKaboom` will not be removed.
 
-- **Q:** Will be there breaking changes? 
-- **A:** Nop, the target of 3001 is no breaking changes, only features
+- **Q:** Will there be any breaking changes?
+- **A:** No, the goal for version 3001 is to have no breaking changes, just functionality.
