@@ -1,3 +1,5 @@
+**Most of the work is finished, except swarming**
+
 The following are a bunch of behavior components which can be used to build "intelligent" enemies or NPCs.
 
 # Sentry
