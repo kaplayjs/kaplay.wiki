@@ -30,3 +30,5 @@ Root
 
 Right now Mask is drawn, then First, and finally Second.
 If we would sort all three nodes first, and the layer and/or z would place First and Second before Mask, we need to know that we need to make the mask active for First and Second. Also, if First and Second are still bunched together, we would want to make the mask active only once to draw both.
+
+To ensure mask determinism, as well as only doing the actual drawing once, we could use pictures.
