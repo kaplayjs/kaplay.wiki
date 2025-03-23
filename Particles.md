@@ -1,3 +1,5 @@
+**Particles is now finished, so the information may no longer be up-to-date.**
+
 Particles is a component so that transformation can be optimized and all particles can be drawn at once.
 
 Particles has options for the emitter and the particles. The emitter decides where, how and when particles are emitted.
