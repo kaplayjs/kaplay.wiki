@@ -7,5 +7,5 @@ This needs support from:
 
 Caveats:
 * As with mask and canvas, there is the problem with draw order. Since the group is drawn as one object, layer/z only works locally within the group. Globally the group can be layered as one object by setting layer or z of the node which has the group component.
-* Mask is not allowed within a group, as it cannot be drawn using one command.
+* Mask, or any other group-like component is not allowed within a group, as it cannot be drawn using one command.
 * ~For the same reason, only one shader and one texture can be used. This may be problematic since primitives use their own 1x1 texture. We will need to put this default texture into the sprite atlas if it isn't already.~
