@@ -7,5 +7,6 @@
 
 ## KAPLAY Meta
 
+- [About Us](https://github.com/kaplayjs/kaplay/wiki/Development-Team)
 - [KAPLAY Manifesto](https://github.com/kaplayjs/kaplay/wiki/Manifesto)
 - [Relation with Kaboom.js](https://github.com/kaplayjs/kaplay/wiki/The-relation-of-kaplay-with-Kaboom)
