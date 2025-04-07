@@ -19,6 +19,6 @@ Essential contributors for KAPLAY
 
 # Legacy Team
 
-The team that are not with us anymore, but definitely changed the story of KAPLAY forever
+Former members who are no longer involved with us, but definitely changed the story of KAPLAY forever
 
 - **tga** - Kaboom.js Creator
