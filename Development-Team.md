@@ -15,7 +15,7 @@ Essential contributors for KAPLAY
 - **AmySpark** - Expert hexagon games developer
 - **Misanthrope** - Designer undercover
 - **niceEli** - Chief MarkOps
-- **dragoncoder047** - Developer specialized in fonts
+- **dragoncoder047** - Developer specialized text and fonts
 
 # Legacy Team
 
