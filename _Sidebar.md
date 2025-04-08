@@ -3,6 +3,7 @@
 
 ## KAPLAY Development
 
+- [Working in the repo](https://github.com/kaplayjs/kaplay/wiki/Working-in-the-codebase)
 - [Criteria of Changelog](https://github.com/kaplayjs/kaplay/wiki/Criteria-of-Changelog)
 
 ## KAPLAY Meta
