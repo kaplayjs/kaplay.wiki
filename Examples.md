@@ -33,6 +33,7 @@ and should follow the following format:
 - `@description`: The example description, without final dot
 - `@difficulty`: Level of difficulty, 0 easy, 1 medium, 2 hard, 3 auto (used for playtests)
 - `@tags`: The example tags, separated by comma. Avaible tags:
+    - `basics`: Suitable for all kaplayers
     - `gobj`: `GameObjRaw` related
     - `comps`: components related
     - `audio`: sound related
