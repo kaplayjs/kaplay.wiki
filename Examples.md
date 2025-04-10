@@ -15,7 +15,7 @@ Creating new files and refreshing will update the list.
 ## Creating examples
 
 For creating new examples, you should follow the metadata. It should be in the top of the file,
-and should follow the follwing format:
+and should follow the following format:
 
 ```js
 /**
