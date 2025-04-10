@@ -12,6 +12,36 @@ They are inside the `/tests/playtests/` folder. Their utility is being the examp
 
 Creating new files and refreshing will update the list.
 
+## Creating examples
+
+For creating new examples, you should follow the metadata. It should be in the top of the file,
+and should follow the follwing format:
+
+```js
+/**
+ * @file Example Title
+ * @description Example Description
+ * @difficulty 0
+ * @tags gobj
+ * @minver 3001.0
+ * @locked
+ */
+
+```
+
+- `@file`: The example name
+- `@description`: The example description, without final dot
+- `@difficulty`: Level of difficulty, 0 easy, 1 medium, 2 hard, 3 auto (used for playtests)
+- `@tags`: The example tags, separated by comma. Avaible tags:
+    - `gobj`: `GameObjRaw` related
+    - `comps`: components related
+    - `audio`: sound related
+    - `input`: input related
+    - `draw`: draw related
+    - `text`: text related
+    - `ai`: enemies/npc AI related
+
+
 ## Example view
 
 When you click one of the files, you can inspect that file running with the local version of KAPLAY. Dev mode rebuild KAPLAY every time you make a change in the source.
