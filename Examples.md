@@ -40,7 +40,7 @@ and should follow the following format:
     - `draw`: draw related
     - `text`: text related
     - `ai`: enemies/npc AI related
-
+    - `animation`: animation related
 
 ## Example view
 
