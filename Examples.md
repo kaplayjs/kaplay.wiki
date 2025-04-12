@@ -36,12 +36,14 @@ and should follow the following format:
     - `basics`: Suitable for all kaplayers
     - `gobj`: `GameObjRaw` related
     - `comps`: components related
+    - `debug`: debug related
     - `audio`: sound related
     - `input`: input related
     - `draw`: draw related
     - `text`: text related
     - `ai`: enemies/npc AI related
     - `animation`: animation related
+    - `math`: math related
 
 ## Example view
 
