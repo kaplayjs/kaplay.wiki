@@ -7,13 +7,13 @@ The team are the people closest to the development of KAPLAY and everything that
 - **lajbel** - Chief potato developer
 - **MF** - Mathematician in charge of kittens
 - **Elaine** - Publicist suitable for all audiences
+- **Misanthrope** - Designer undercover
 
 # Core Contributors
 
 Essential contributors for KAPLAY
 
 - **AmySpark** - Expert hexagon games developer
-- **Misanthrope** - Designer undercover
 - **niceEli** - Chief MarkOps
 - **dragoncoder047** - Developer specialized text and fonts
 
