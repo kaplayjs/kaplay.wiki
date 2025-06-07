@@ -41,3 +41,15 @@ For the edge case where someone changes something in update and expects to retri
 
 # Dirty flags
 
+When the transform changes, or any aspect of the area, set the world area to dirty. When the world area is requested, update it before returning if dirty.
+
+## Pros
+
+* The world area will be up-to-date when the local transform or area has changed.
+
+## Cons
+
+* The world area will be stale if one or more of the ancestor transforms have changed.
+
+Theoretically it is possible to set the dirty flag on all descendants when some aspect of the transform or area changes, however this may impair performance.
+One might think that another solution is to check not only the object's dirty flag, but ancestors as well. But this won't work as you only update local flags, so you basically stay dirty.
