@@ -11,11 +11,11 @@ Basically, an area needs it's world area updated if:
 * The transform of an ancestor changes.
 
 There are several ways to implement this, but all come with pros and cons:
-* Always recalculate.
-* Recalculate in fixed points in the pipeline, allow the user to update manually.
-* Use dirty flags.
+1. Always recalculate.
+2. Recalculate in fixed points in the pipeline, allow the user to update manually.
+3. Use dirty flags.
 
-# Always recalculate
+# 1. Always recalculate
 
 This is how it works now, worldArea() just transforms the local area using the transform.
 
@@ -27,7 +27,7 @@ This is how it works now, worldArea() just transforms the local area using the t
 
 * If the world area didn't change, we do unnecessary calculations.
 
-# Recalculate during pipeline
+# 2. Recalculate during pipeline
 
 We recalculate between update and draw. This way draw has the newest world area when clipping. If the area participates in the physics step(s), it is updated when moved during physics. So update also gets the updated world area.
 For the edge case where someone changes something in update and expects to retrieve the updated word area, a custom refresh flag can be passed to worldArea().
@@ -41,7 +41,7 @@ For the edge case where someone changes something in update and expects to retri
 
 * ??
 
-# Dirty flags
+# 3. Dirty flags
 
 When the transform changes, or any aspect of the area, set the world area to dirty. When the world area is requested, update it before returning if dirty.
 
