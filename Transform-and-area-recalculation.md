@@ -55,6 +55,6 @@ When the transform changes, or any aspect of the area, set the world area to dir
 
 * The world area will be stale if one or more of the ancestor transforms have changed.
 
-Theoretically it is possible to set the dirty flag on all descendants when some aspect of the transform or area changes, however this may impair performance.
+Theoretically it is possible to set the dirty flag on all descendants when some aspect of the transform or area changes, however this may impair performance (think a level rotating with 256 tiles).
 
-One might think that another solution is to check not only the object's dirty flag, but ancestors as well. But this won't work as you only update local flags, so you basically you would update your world area, but the ancestor flag stays dirty, so next time you'll update it again. You would have to update all dirty ancestors as well in order to clear all their flags, even if you have no use of their world area.
+One might think that another solution is to check not only the object's dirty flag, but ancestors' flags as well. But this won't work as you can only update local flags, so you basically you would update your world area, but the ancestor flag stays dirty, so next time you'll update your world area again, even though it didn't change. You would have to update all dirty ancestors as well in order to clear all their flags, even if you have no use of their world area.
