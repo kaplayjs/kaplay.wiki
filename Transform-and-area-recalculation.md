@@ -10,6 +10,8 @@ Basically, an area needs it's world area updated if:
 * The transform of the object changes.
 * The transform of an ancestor changes.
 
+# How
+
 There are several ways to implement this, but all come with pros and cons:
 1. Always recalculate.
 2. Recalculate in fixed points in the pipeline, allow the user to update manually.
