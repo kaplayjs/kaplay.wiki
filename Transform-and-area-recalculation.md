@@ -1,3 +1,5 @@
+# Why
+
 We want to avoid superfluous recalculation of world areas:
 * Fixed tiles' world areas never change.
 * Only when objects move, rotate or scale does their world area change.
