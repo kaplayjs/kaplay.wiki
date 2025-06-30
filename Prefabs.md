@@ -46,15 +46,27 @@ Would give
 
 ## API
 
+### loadPrefab
+
+```ts
 loadPrefab(name, uri);
+```
 
 Loads an object hierarchy serialized and converted to json and converts it to javascript data in order to use it as deserialization data for a prefab.
 
+### addPrefab
+
+```ts
 addPrefab(name | data)
 GameObj.addPrefab(name | data)
+```
 
 Adds a prefab by deserializing all the objects, and returns the new root object of the prefab.
 
+### createPrefab
+
+```ts
 createPrefab(obj)
+```
 
 Serializes the object and its children and returns javascript data.
