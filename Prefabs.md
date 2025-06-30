@@ -11,7 +11,6 @@ add([pos(0, 100), rotate(90), sprite("bean")]) would serialize its components so
 }
 ```
 
-
 To deserialize, you need functions which are registered
 
 ```ts
@@ -20,3 +19,27 @@ registerFactory("rotate", data => { return rotate(data.angle); });
 ```
 
 so addPrefab(data) will read all fields, finds "pos", calls the factory method and passes data["pos"], thus obtaining the component and adding it to a list and finally returns add(list).
+
+When calling serialize on an object, it will serialize all its components, as well as its children
+
+```ts
+obj = add([pos(100, 100)]);
+obj.add([pos(0, 100), rotate(90), sprite("bean")]);
+
+obj.serialize()
+```
+
+Would give
+
+```ts
+{
+  pos: {x: 100, y: 100},
+  children: [
+    {
+      pos: {x: 0, y: 100},
+      rotate: { angle: 90 },
+      sprite: { sprite: "bean" }
+    }
+  ]
+}
+```
