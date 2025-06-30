@@ -1,0 +1,22 @@
+Each component will need a method called serialize, which serializes the component into plain data, which can be converted to JSON
+
+For example for pos, it would serialize the position, for rotate the angle.
+add([pos(0, 100), rotate(90), sprite("bean")]) would serialize its components so you get
+
+```ts
+{
+  pos: {x: 0, y: 100},
+  rotate: { angle: 90 },
+  sprite: { sprite: "bean" }
+}
+```
+
+
+To deserialize, you need functions which are registered
+
+```ts
+registerFactory("pos", data => { return pos(data.pos); });
+registerFactory("rotate", data => { return rotate(data.angle); });
+```
+
+so addPrefab(data) will read all fields, finds "pos", calls the factory method and passes data["pos"], thus obtaining the component and adding it to a list and finally returns add(list).
