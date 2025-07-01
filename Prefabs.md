@@ -111,3 +111,9 @@ Serializes the object and its children, registers the prefab as asset and return
   }
 }
 ```
+
+## TODO
+
+- References to textures (for uvquad, particles).
+- Event callbacks
+- Customizing prefab children from addPrefab.
