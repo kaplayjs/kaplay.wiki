@@ -71,6 +71,12 @@ createPrefab(obj)
 
 Serializes the object and its children and returns javascript data.
 
+```ts
+createPrefab(name, obj)
+```
+
+Serializes the object and its children, registers the prefab as asset and returns javascript data.
+
 ## File format (.kaprefab)
 
 ```ts
