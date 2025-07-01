@@ -70,3 +70,22 @@ createPrefab(obj)
 ```
 
 Serializes the object and its children and returns javascript data.
+
+## File format (.kaprefab)
+
+```ts
+{
+  "info": {
+    "name": "Hexagon",
+    "creator": "Amy",
+    "exporter": "KAPLAYGROUND"
+  },
+  "data":
+    [
+      "polygon": { "pts": [ ... ] },
+      "color": { r: 255, g: 255, b: 255 },
+      "anchor": "center"
+    ]
+  }
+}
+```
