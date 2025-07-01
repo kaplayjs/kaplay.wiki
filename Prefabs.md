@@ -63,6 +63,17 @@ GameObj.addPrefab(name | data)
 
 Adds a prefab by deserializing all the objects, and returns the new root object of the prefab.
 
+```ts
+addPrefab(name | data, Comp[])
+GameObj.addPrefab(name | data, Comp[])
+```
+
+Advanced usage, in order to customize a prefab
+
+```ts
+addPrefab("hexagon", [pos(200, 200), color(BLUE)]);
+```
+
 ### createPrefab
 
 ```ts
