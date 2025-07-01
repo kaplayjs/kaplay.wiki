@@ -1,7 +1,12 @@
 Each component will need a method called serialize, which serializes the component into plain data, which can be converted to JSON
 
 For example for pos, it would serialize the position, for rotate the angle.
-add([pos(0, 100), rotate(90), sprite("bean")]) would serialize its components so you get
+
+```ts
+add([pos(0, 100), rotate(90), sprite("bean")]);
+```
+
+would serialize its components so you get
 
 ```ts
 {
