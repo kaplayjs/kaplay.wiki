@@ -87,11 +87,11 @@ Serializes the object and its children, registers the prefab as asset and return
     "exporter": "KAPLAYGROUND"
   },
   "data":
-    [
+    {
       "polygon": { "pts": [ ... ] },
       "color": { r: 255, g: 255, b: 255 },
       "anchor": "center"
-    ]
+    }
   }
 }
 ```
