@@ -116,4 +116,4 @@ Serializes the object and its children, registers the prefab as asset and return
 
 - References to textures (for uvquad, particles).
 - Event callbacks
-- Customizing prefab children from addPrefab. For example using `addPrefab("button", [pos(200, 50)], {"button_text": [text("Options")]})` to customize the text on child called button_text.
+- Customizing prefab children from addPrefab. For example using `addPrefab("button", [pos(200, 50)], {"button_text": [text("Options")]})` to customize the text on child called button_text. Or `addPrefab("button", { children: { "0": [text("Options")] } });` by index.
