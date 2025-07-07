@@ -22,14 +22,21 @@ would serialize its components so you get
 }
 ```
 
-To deserialize, you need functions which are registered
+> [!NOTE]  
+> Components serialized data should always be the most verbose possible `pos: { pos: { x: 0, y: 100 } }` instead of `pos: { x: 0, y: 100 }` makes easy later serialize future pos component data
+
+## Component Deserialization
+
+We register a function that deserializes the component using its data:
 
 ```ts
 registerFactory("pos", data => { return pos(data.pos); });
 registerFactory("rotate", data => { return rotate(data.angle); });
 ```
 
-so addPrefab(data) will read all fields, finds "pos", calls the factory method and passes data["pos"], thus obtaining the component and adding it to a list and finally returns add(list).
+so `addPrefab(data)` will read all fields, finds "pos", calls the factory method and passes data["pos"], thus obtaining the component and adding it to a list and finally returns add(list).
+
+## Object Serialization
 
 When calling serialize on an object, it will serialize all its components, as well as its children
 
