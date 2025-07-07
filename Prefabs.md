@@ -99,19 +99,17 @@ Serializes the object and its children, registers the prefab as asset and return
 
 ## File format (.kaprefab)
 
-```ts
+```json
 {
   "info": {
     "name": "Hexagon",
     "creator": "Amy",
     "exporter": "KAPLAYGROUND"
   },
-  "data":
-    {
+  "data": {
       "polygon": { "pts": [ ... ] },
       "color": { r: 255, g: 255, b: 255 },
       "anchor": "center"
-    }
   }
 }
 ```
