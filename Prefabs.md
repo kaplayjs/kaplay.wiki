@@ -2,9 +2,11 @@
 
 ---
 
+## Component Serialization
+
 Each component will need a method called serialize, which serializes the component into plain data, which can be converted to JSON
 
-For example for pos, it would serialize the position, for rotate the angle.
+For example for `pos`, it would serialize the position, to rotate the angle:
 
 ```ts
 add([pos(0, 100), rotate(90), sprite("bean")]);
@@ -14,7 +16,7 @@ would serialize its components so you get
 
 ```ts
 {
-  pos: {x: 0, y: 100},
+  pos: { pos: { x: 0, y: 100 } },
   rotate: { angle: 90 },
   sprite: { sprite: "bean" }
 }
