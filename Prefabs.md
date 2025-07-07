@@ -1,3 +1,7 @@
+**Status:** In Progress
+
+---
+
 Each component will need a method called serialize, which serializes the component into plain data, which can be converted to JSON
 
 For example for pos, it would serialize the position, for rotate the angle.
