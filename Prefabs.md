@@ -177,8 +177,8 @@ When a game or scene is saved, all assets are saved too.
         "tags": ["Goodbye", "Hello"]
       },
       {
+        "prefab" : { "name": "hexagon" },
         "components": {
-          "prefab" : { "name": "hexagon" }
           "color"  : { "color": {"r": 255, "g": 255, "b": 255} },
           "anchor" : {"anchor": "center"},
         },
