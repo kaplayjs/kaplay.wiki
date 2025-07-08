@@ -115,13 +115,48 @@ Serializes the object and its children, registers the prefab as asset and return
     "creator": "Amy",
     "exporter": "KAPLAYGROUND"
   },
+  "data": {
+    "components": {
+      "color"  : { "color": {"r": 255, "g": 255, "b": 255} },
+      "anchor" : { "anchor": "center" },
+      "polygon": { "pts": [] }
+    },
+    "tags": ["Goodbye", "Hello"],
+    "children": [
+      {
+        "components": {
+          "color"  : { "color": {"r": 255, "g": 255, "b": 255} },
+          "anchor" : {"anchor": "center"},
+          "sprite" : { "sprite": "kat" }
+        },
+        "tags": ["Goodbye", "Hello"]
+      }
+    ]
+  }
+}
+```
+
+## File format (.ka????)
+
+When a game or scene is saved, all assets are saved too.
+
+```json
+{
+  "info": {
+    "name": "Hexagon game",
+    "creator": "Amy",
+    "exporter": "KAPLAYGROUND"
+  },
   "assets": {
     "sprite": [
       { "name": "bean", "uri": "sprites/bean.png" },
       { "name": "kat", "uri": "sprites/kat.png" }
-    ]
+    ],
     "canvas": [
       { "name": "canvas", "width": 320, "height": 200 }
+    ],
+    "prefab" : [
+      { "name": "hexagon", "uri": "prefabs/hexagon.kaprefab" }
     ]
   }
   "data": {
@@ -138,6 +173,14 @@ Serializes the object and its children, registers the prefab as asset and return
           "color"  : { "color": {"r": 255, "g": 255, "b": 255} },
           "anchor" : {"anchor": "center"},
           "sprite" : { "sprite": "kat" }
+        },
+        "tags": ["Goodbye", "Hello"]
+      },
+      {
+        "components": {
+          "prefab" : { "name": "hexagon" }
+          "color"  : { "color": {"r": 255, "g": 255, "b": 255} },
+          "anchor" : {"anchor": "center"},
         },
         "tags": ["Goodbye", "Hello"]
       }
