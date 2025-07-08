@@ -116,12 +116,12 @@ Serializes the object and its children, registers the prefab as asset and return
     "exporter": "KAPLAYGROUND"
   },
   "assets": {
-    sprite: [
-      { name: "bean", uri: "sprites/bean.png" },
-      { name: "kat", uri: "sprites/kat.png" }
+    "sprite": [
+      { "name": "bean", "uri": "sprites/bean.png" },
+      { "name": "kat", "uri": "sprites/kat.png" }
     ]
-    canvas: [
-      { name: "canvas", width: 320, height: 200 }
+    "canvas": [
+      { "name": "canvas", "width": 320, "height": 200 }
     ]
   }
   "data": {
@@ -129,7 +129,7 @@ Serializes the object and its children, registers the prefab as asset and return
       "color"  : { "color": {"r": 255, "g": 255, "b": 255} },
       "anchor" : { "anchor": "center" },
       "polygon": { "pts": [] }
-      "drawon" : { canvas: "canvas" }
+      "drawon" : { "canvas": "canvas" }
     },
     "tags": ["Goodbye", "Hello"],
     "children": [
@@ -137,7 +137,7 @@ Serializes the object and its children, registers the prefab as asset and return
         "components": {
           "color"  : { "color": {"r": 255, "g": 255, "b": 255} },
           "anchor" : {"anchor": "center"},
-          "sprite" : { sprite: "kat" }
+          "sprite" : { "sprite": "kat" }
         },
         "tags": ["Goodbye", "Hello"]
       }
