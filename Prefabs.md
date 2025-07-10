@@ -92,6 +92,8 @@ Advanced usage, in order to customize a prefab
 addPrefab("hexagon", [pos(200, 200), color(BLUE)]);
 ```
 
+An object added as a prefab, will serialize as a prefab or modified prefab. It retains its prefab-ness. This means that if the prefab is modified, by repositioning it for example, only a reference to the prefab and the new position is stored when serializing. (We may need to add an option to "flatten" the object at creation if this behavior would not be desired).
+
 ### createPrefab
 
 ```ts
