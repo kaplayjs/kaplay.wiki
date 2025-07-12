@@ -134,6 +134,20 @@ addPrefab("hexagon", [pos(200, 200), color(BLUE)]);
 }
 ```
 
+If a prefab has children nodes, for which some are modified, we may store these modifications as follows
+
+```ts
+{
+  prefab: "hexagon",
+  pos: { x: 0, y: 100 }
+  children: [
+    {}, // no change
+    { color: { 255, 0, 255 } }
+  ]
+}
+
+However, if the prefab would be modified to have a different amount of children, or the order changes, this wouldn't work. It may therefore be better to use named objects.
+
 ### createPrefab
 
 ```ts
