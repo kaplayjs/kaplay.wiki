@@ -145,6 +145,7 @@ If a prefab has children nodes, for which some are modified, we may store these 
     { color: { 255, 0, 255 } }
   ]
 }
+```
 
 However, if the prefab would be modified to have a different amount of children, or the order changes, this wouldn't work. It may therefore be better to use named objects.
 
