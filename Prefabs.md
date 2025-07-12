@@ -139,7 +139,7 @@ If a prefab has children nodes, for which some are modified, we may store these 
 ```ts
 {
   prefab: "hexagon",
-  pos: { x: 0, y: 100 }
+  pos: { x: 0, y: 100 },
   children: [
     {}, // no change
     { color: { 255, 0, 255 } }
