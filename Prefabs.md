@@ -62,6 +62,37 @@ Would give
 }
 ```
 
+### Children 
+
+Children are serialized and placed in a field called "children".
+
+```ts
+{
+  pos: { pos: { x: 0, y: 100 } },
+  rotate: { angle: 90 },
+  sprite: { sprite: "bean" }
+  children: [
+    {
+      pos: { pos: { x: 0, y: 100 } },
+      rotate: { angle: -90 },
+      sprite: { sprite: "cat" }
+    }
+  ]
+}
+
+### Tags
+
+Tags are serialized in a tag field.
+
+```ts
+{
+  pos: { pos: { x: 0, y: 100 } },
+  rotate: { angle: 90 },
+  sprite: { sprite: "bean" }
+  tags: ["bean"]
+}
+```
+
 ## API
 
 ### loadPrefab
@@ -94,6 +125,13 @@ addPrefab("hexagon", [pos(200, 200), color(BLUE)]);
 
 > [!NOTE]  
 > An object added as a prefab, will serialize as a prefab or modified prefab. It retains its prefab-ness. This means that if the prefab is modified, by repositioning it for example, only a reference to the prefab and the new position is stored when serializing. (We may need to add an option to "flatten" the object at creation if this behavior would not be desired).
+
+```ts
+{
+  prefab: "hexagon",
+  pos: { x: 0, y: 100 }
+}
+```
 
 ### createPrefab
 
