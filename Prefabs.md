@@ -70,7 +70,7 @@ Children are serialized and placed in a field called "children".
 {
   pos: { pos: { x: 0, y: 100 } },
   rotate: { angle: 90 },
-  sprite: { sprite: "bean" }
+  sprite: { sprite: "bean" },
   children: [
     {
       pos: { pos: { x: 0, y: 100 } },
@@ -89,7 +89,7 @@ Tags are serialized in a tag field.
 {
   pos: { pos: { x: 0, y: 100 } },
   rotate: { angle: 90 },
-  sprite: { sprite: "bean" }
+  sprite: { sprite: "bean" },
   tags: ["bean"]
 }
 ```
