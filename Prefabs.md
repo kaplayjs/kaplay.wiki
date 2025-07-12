@@ -79,6 +79,7 @@ Children are serialized and placed in a field called "children".
     }
   ]
 }
+```
 
 ### Tags
 
