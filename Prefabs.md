@@ -268,4 +268,3 @@ to customize the text on child called button_text. Or
 addPrefab("button", { children: { "0": [text("Options")] } });
 ```
 by index.
-- Tags, we forgot about tags.
