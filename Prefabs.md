@@ -255,6 +255,52 @@ When a game or scene is saved, all assets are saved too.
 }
 ```
 
+## Events and custom code
+
+In order to serialize custom behavior, you need to add a custom named component with a serialize method. For example, a state component's events can be initializes in the add event callback of a custom component.
+
+```ts
+function enemy() {
+  id: "enemy",
+  add() {
+    const player = get("player");
+    this.onStateEnter("attack", () => 
+    {
+      this.play("attackAnim", {
+        onEnd: () => enemy.enterState("idle", rand(1, 3)),
+      });
+      checkHit(this, player);
+    });
+    this.onStateEnter("idle", (time) =>     
+    {
+      this.play("idleAnim");
+      wait(time, () =>    
+        this.enterState("move"));
+    });
+    this.onStateUpdate("move", () => {
+      this.follow(player);
+      if (this.pos.dist(player.pos) < 16) {
+        this.enterState("attack");
+      }
+    });
+  },
+  serialize() {
+    return {};
+  }
+}
+
+registerFactory("enemy", data => { return enemy(); });
+
+const enemyObj = add([
+    pos(80, 100),
+    sprite("robot"),
+    state("idle", ["idle", "attack", "move"]),
+    enemy()
+]);
+
+createPrefab("enemy", enemyObj);
+```
+
 ## TODO
 
 - References to textures (for uvquad, particles).
