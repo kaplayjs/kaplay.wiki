@@ -267,7 +267,7 @@ function enemy() {
     this.onStateEnter("attack", () => 
     {
       this.play("attackAnim", {
-        onEnd: () => enemy.enterState("idle", rand(1, 3)),
+        onEnd: () => this.enterState("idle", rand(1, 3)),
       });
       checkHit(this, player);
     });
