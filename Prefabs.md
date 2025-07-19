@@ -304,7 +304,7 @@ createPrefab("enemy", enemyObj);
 ## TODO
 
 - References to textures (for uvquad, particles).
-- Event callbacks
+- ~~Event callbacks~~ -> use custom components
 - Customizing prefab children from addPrefab. For example using 
 ```ts
 addPrefab("button", [pos(200, 50)], {"button_text": [text("Options")]})
@@ -314,3 +314,4 @@ to customize the text on child called button_text. Or
 addPrefab("button", { children: { "0": [text("Options")] } });
 ```
 by index.
+- If a file called enemy.js or enemy.ts in kaplayground is created, exporting a component method and factory, add it to the "add component" menu.
