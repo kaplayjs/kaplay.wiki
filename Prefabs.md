@@ -315,3 +315,4 @@ addPrefab("button", { children: { "0": [text("Options")] } });
 ```
 by index.
 - If a file called enemy.js or enemy.ts in kaplayground is created, exporting a component method and factory, add it to the "add component" menu.
+- Scene behavior. Serialized object behavior can be customized using components, but what about global events? We could use object scoped global events, and use components on said object, but isn't there a better way?
