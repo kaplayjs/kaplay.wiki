@@ -15,4 +15,5 @@
 
 ## Upcoming features
 
+- [Help Wanted](Help-Wanted)
 - [Prototypes](New-feature-prototyping)
