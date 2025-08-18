@@ -14,10 +14,11 @@ const anim = obj.animation.get("idle");
 anim.animate("opacity", [1.0, 0.0, 1.0]); // Overwrites if this track already exists
 ```
 
-## animation.play(name?: string)
+## animation.play(name?: string, opt?: PlayOpt)
 
 To make it easier for users, and more practical, animations will be named. So obj.animation.play("walk") and obj.animation.play("idle") will reset the timeline and play the specified animations.
 Omitting the name will play the default animation.
+PlayOpt will contain options such as blending parameters to blend between animations.
 
 ```ts
 obj.animation.play("idle");
@@ -33,7 +34,7 @@ obj.animation.stop();
 
 # Animation methods
 
-## animate(name: string, values, opt)
+## animate(name: string, values: T[], opt? AnimateOpt)
 
 Applies animation to a property.
 
