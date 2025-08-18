@@ -41,6 +41,7 @@ Applies animation to a property.
 ```ts
 const anim = obj.animation.get("idle");
 anim.animate("opacity", [1.0, 0.0, 1.0]); // Overwrites if this track already exists
+anim.animate("pos", [vec2(0,0), vec2(0,-2), vec2(0,0)]);
 ```
 
 Applies animation to a descendant's property.
