@@ -1,6 +1,6 @@
 # New components
 
-* [Animate](Animate updates)
+* [Animate](Animate)
 * [Camera](Camera-and-Viewport)
 * [Behaviors](Behaviors)
 * [Prefabs](Prefabs)
