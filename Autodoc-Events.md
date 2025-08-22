@@ -1,4 +1,4 @@
-Would be cool autodocument events in a table like this one
+Would be cool autogenerate documentation for events, in form of a table like this one:
 
 | Event   | Comp     | Description                                   | Global Handler | Object Handler              | Triggered by      |
 |---------|----------|-----------------------------------------------|----------------|-----------------------------|-------------------|
