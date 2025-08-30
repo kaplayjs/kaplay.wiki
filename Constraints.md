@@ -19,7 +19,7 @@ Planned:
 
 Nomenclature:
 * Root: The start of the IK chain
-* End effector: The end of the IK chain, which tried to reach the target.
+* End effector: The end of the IK chain, which tries to reach the target.
 * Target: The point for the end effector to reach.
 
 ```ts
