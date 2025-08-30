@@ -1,9 +1,9 @@
 Currently there are the following constraints:
-* Translation: Constraints the translation of the object to that of the target.
-* Rotation: Constraints the rotation of the object to that of the target.
-* Scale: Constraints the scale of the object to that of the target.
-* Transform: Constraints the transform of the object to that of the target.
-* Distance: Constraints the distance between the object and the target.
+* **Translation**: Constraints the translation of the object to that of the target.
+* **Rotation**: Constraints the rotation of the object to that of the target.
+* **Scale**: Constraints the scale of the object to that of the target.
+* **Transform**: Constraints the transform of the object to that of the target.
+* **Distance**: Constraints the distance between the object and the target.
 
 These constraints all work in world space. For example, distance is measured in world space, not local space. So even if an object scales times 2, a distance of 200 pixels is still 200 pixels in world space, not 200 pixels in local space, which would be 400 pixels in world space.
 
