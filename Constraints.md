@@ -31,11 +31,11 @@ constraint.ik(target, {
 });
 ```
 Parameters:
-* algorithm:
-  * FABRIK (Forward And Backward Reaching   Inverse Kinematics): Fast, but unable to use angle constraints.
-  * CCD (Cyclic Coordinate Descent): Slower, but can use angle constraints.
-* depth: Defines the actual IK chain. A depth of 2 means that the chain root is two parents from the end effector.
-* iterations: The amount of iterations of the algorithm during one frame.
+* **algorithm**:
+  * **FABRIK** (Forward And Backward Reaching   Inverse Kinematics): Fast, but unable to use angle constraints.
+  * **CCD** (Cyclic Coordinate Descent): Slower, but can use angle constraints.
+* **depth**: Defines the actual IK chain. A depth of 2 means that the chain root is two parents from the end effector.
+* **iterations**: The amount of iterations of the algorithm during one frame.
 
 Angle constraints can be set (if using CCD) using a bone component.
 
@@ -61,7 +61,7 @@ constraint.path(target, {
 The target needs to have a path component.
 
 Parameters:
-* distance: Current normalized distance on the path, between 0 and 1.
+* **distance**: Current normalized distance on the path, between 0 and 1.
 * offset: The offset from the path.
-* followMotion: If true, the angle of the object is adapted in order to orient itself according to the path motion.
-* strength: How much the constraint impacts the position of the object, usually 1.
+* **followMotion**: If true, the angle of the object is adapted in order to orient itself according to the path motion.
+* **strength**: How much the constraint impacts the position of the object, usually 1.
