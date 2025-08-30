@@ -25,7 +25,8 @@ Nomenclature:
 ```ts
 constraint.ik(target, { 
   algorithm: "ccd",
-  depth: 2, 
+  depth: 2,
+  iterations:10,
   strength: 1
 });
 ```
@@ -34,11 +35,16 @@ Parameters:
   * FABRIK (Forward And Backward Reaching   Inverse Kinematics): Fast, but unable to use angle constraints.
   * CCD (Cyclic Coordinate Descent): Slower, but can use angle constraints.
 * depth: Defines the actual IK chain. A depth of 2 means that the chain root is two parents from the end effector.
+* iterations: The amount of iterations of the algorithm during one frame.
 
 Angle constraints can be set (if using CCD) using a bone component.
 
 ```ts
-bone({ minAngle: -180, maxAngle: 180 });
+bone({ 
+  minAngle: -180, 
+  maxAngle: 180,
+  length: 100
+});
 ```
 
 # Path constraint
