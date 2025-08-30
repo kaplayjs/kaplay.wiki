@@ -37,7 +37,7 @@ Parameters:
 * **depth**: Defines the actual IK chain. A depth of 2 means that the chain root is two parents from the end effector.
 * **iterations**: The amount of iterations of the algorithm during one frame.
 
-Angle constraints can be set (if using CCD) using a bone component.
+Angle constraints can be set (if using CCD) using a bone component. It can also be used to avoid drift of the bone length.
 
 ```ts
 bone({ 
