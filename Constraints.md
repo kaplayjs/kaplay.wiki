@@ -62,6 +62,6 @@ The target needs to have a path component.
 
 Parameters:
 * **distance**: Current normalized distance on the path, between 0 and 1.
-* offset: The offset from the path.
+* **offset**: The offset from the path.
 * **followMotion**: If true, the angle of the object is adapted in order to orient itself according to the path motion.
 * **strength**: How much the constraint impacts the position of the object, usually 1.
