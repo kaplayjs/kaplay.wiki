@@ -3,6 +3,7 @@
 * [Animate](Animate)
 * [Camera](Camera-and-Viewport)
 * [Behaviors](Behaviors)
+* [Hover](Hover)
 * [Prefabs](Prefabs)
 * [State](State)
 * [Viewport](Camera-and-Viewport)
