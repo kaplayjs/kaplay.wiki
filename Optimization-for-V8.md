@@ -10,3 +10,4 @@ When you have to work:
 
 ## Resources
 
+- [JSBenchmark](https://jsbenchmark.com/) - Tool for Benchmarking JS
