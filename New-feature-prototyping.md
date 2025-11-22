@@ -1,3 +1,7 @@
+# Stuff we may add to repo?
+
+- https://github.com/marketplace/actions/check-changelog
+
 # New components
 
 * [Animate](Animate)
