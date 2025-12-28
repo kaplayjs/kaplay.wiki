@@ -16,9 +16,7 @@ Nothing at the moment.
 
 Nothing at the moment.
 
-## KAPLAYGROUND
-
-
+# KAPLAYGROUND
 
 ## Q1
 
@@ -36,9 +34,7 @@ Nothing at the moment.
 
 Nothing at the moment.
 
-## KAPLAY Docs (Website)
-
-
+# KAPLAY Docs (Website)
 
 ## Q1
 
