@@ -4,7 +4,7 @@ KAPLAY is made by a great team of contributors and people who help us every day 
 
 The team are the people closest to the development of KAPLAY and everything that has to do with it.
 
-- **lajbel** - Chief potato developer
+- **lajbel** - Chief bug developer
 - **MF** - Mathematician in charge of kittens
 - **Misanthrope** - Designer undercover
 
