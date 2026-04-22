@@ -1,5 +1,11 @@
 In order to reduce Un-tested / Buggy PRs merged, I propose a serie of changes for applying some kind of quality standard in PRs
 
+# Quality Assurance Process for PRs
+
+QAP for PRs is a serie of process for ensuring PR's are tested and can be correctly registered for future reference. It includes:
+
+1. Each PR should have a test modified, added or deleted depending of the PR specifications
+
 ## Fixes proof / Register
 
 When a change is made in any feature of KAPLAY, the following process would be adding a test in `tests/`, or modifying one
