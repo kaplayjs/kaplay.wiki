@@ -34,14 +34,9 @@ onUpdate(() => {
 });
 ```
 
-### Modify a test (TODO)
+### Modify a test
 
-```js
-/**
- * @title A title that explains what the test is for (Jump)
- * @includes A list of functions, names, included for reference (body, area, BodyCompOpt)
- */
-
+```diff
 // PR #1008 Feature Showcase
 kaplay();
 
@@ -50,13 +45,6 @@ const bean = add([ pos(0, startY) ]);
 
 bean.jump();
 
-onUpdate(() => {
-    if(bean.pos.y != startY) {
-        debug.log("test passed")
-    }
-});
++ // PR #1009 Double Jumping
++ bean.doubleJump()
 ```
-
-
-
-
