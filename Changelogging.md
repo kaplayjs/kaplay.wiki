@@ -4,7 +4,7 @@ As described at the top of `CHANGELOG.md`, we based our format in the specificat
 
 ## Changelog Matrix
 
-You can use this table to determine if a change needs or not a changelog.
+You can use this table to determine if a change needs a changelog or not
 
 | Type of change | Changelog Entry (heading) |
 | - | - |
