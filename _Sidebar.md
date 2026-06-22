@@ -4,8 +4,8 @@
 ## KAPLAY Development
 
 - [Working in the codebase](https://github.com/kaplayjs/kaplay/wiki/Working-in-the-codebase)
-  - [Examples](https://github.com/kaplayjs/kaplay/wiki/Examples)
-- [Criteria of Changelog](https://github.com/kaplayjs/kaplay/wiki/Criteria-of-Changelog)
+- [Examples](https://github.com/kaplayjs/kaplay/wiki/Examples)
+- [Changelogging](https://github.com/kaplayjs/kaplay/wiki/Criteria-of-Changelog)
 - [Writing tests](https://github.com/kaplayjs/kaplay/wiki/Writing-tests)
 
 ## KAPLAY Meta
