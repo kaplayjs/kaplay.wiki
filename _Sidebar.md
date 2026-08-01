@@ -7,7 +7,9 @@
 - [Examples](https://github.com/kaplayjs/kaplay/wiki/Examples)
 - [Changelogging](https://github.com/kaplayjs/kaplay/wiki/Changelogging)
 - [Writing tests](https://github.com/kaplayjs/kaplay/wiki/Writing-tests)
-- [Issues](https://github.com/kaplayjs/kaplay/wiki/Cataloging-Issues)
+
+## KAPLAY Tasks
+- [Issue Classification](https://github.com/kaplayjs/kaplay/wiki/Cataloging-Issues)
 
 ## KAPLAY Meta
 
