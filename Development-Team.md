@@ -7,12 +7,13 @@ The team are the people closest to the development of KAPLAY and everything that
 - **lajbel** - Chief bug developer
 - **MF** - Mathematician in charge of kittens
 - **Misanthrope** - Designer undercover
+- **AmySpark** - Expert hexagon games developer
+- **beem** - Newspaper writer
 
 # Core Contributors
 
 Essential contributors for KAPLAY
 
-- **AmySpark** - Expert hexagon games developer
 - **niceEli** - Chief MarkOps
 - **dragoncoder047** - Developer specialized text and fonts
 
